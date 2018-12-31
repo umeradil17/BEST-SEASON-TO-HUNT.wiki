@@ -1,0 +1,17 @@
+Some people believe that hunting can be done at any time, and we could see that practically, it is possible. Hunting can be done by anybody who has interest in it, but immeasurable success in it can only be engineered by good knowledge and skills of this profession. Part of this knowledge is the, knowledge of the best or appropriate time to hunt games. It is quite understandable that animals have series of characters that is peculiar to them, but they have some certain thing in common which are influenced by certain seasons. This knowledge is what we use to know the best season to go for these games. So let us look together the best season for [hunting games](http://bowtricks.com/best-archery-gloves/).
+
+**NON RUTTING SEASON**
+
+Rutting season is the season that animals breed and have more children. Animals exhibit several reproductive characters, and they often mate to give birth to young ones. So rutting season can simply be called breeding season, this usually occur as early as the end of September and lasts throughout the winter season. Winter season is known to be the coldest season of the year in polar and temperate region, and this is the month that supports rutting most. The only set of animals that do not breed are the castrated male animals, so during this period, animals that are hunted are not that delicious. The breeding process is a process that affects the flavor of these breeding animals. So an experienced hunter will surely know that, hunting in winter season will make him to consume meat with little flavor. Therefore, winter season is not a good season for hunting.
+
+**SUMMER SEASON**
+
+Summer season is the hottest season of the year; it has longest day and shortest night. The vegetation of this season is the best for animals. Animals eat quality grasses in enough quantity during this season and this makes them to strive well, thereby giving their meat a very good flavor. Animals store enough fat during this season, but as snow started to cover the ground, animals need to go extra mile to search for their food, and this makes them loose fat that has already being stored during summer. So, by the time spring season comes, their taste will no longer be palatable. Summer season is therefore one of the best seasons to hunt animals.
+
+**OPEN SEASON**
+
+Open season is known to be the only season in a year that the law of a particular geographical area supports hunting. The legislation of each country or state has specific time that [hunting](http://bowtricks.com/best-beginner-compound-bow/) is allowed, with the aim of regulating this act, in other to ensure the preservation of wildlife, and allow them to strive for survival without the fear of any threat from man. The direct opposite of open season is the close season, the season when hunting is highly prohibited. This is usually the season that animals breed, so as to ensure their continuity in their ecosystem. So a hunter must learn to be conversant with the law of the land, so as to be able to differentiate between close and open season, to avoid penalty.
+
+**CONCLUSION**
+
+ The above seasons are very helpful, for hunter to know when to hunt games with good quality of meats in good quantity.   
